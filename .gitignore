@@ -1,0 +1,16 @@
+# Global node_modules ignore
+node_modules/
+
+# Frontend
+coffee-menu-app/node_modules/
+
+# Backend
+backend/node_modules/
+backend/.env
+
+# Environment
+.env
+
+# Build files
+dist/
+build/
